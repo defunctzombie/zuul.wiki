@@ -1,7 +1,7 @@
-####[[installation]]  
-####[[quickstart]]  
-####[[cloud testing]]  
-####[[travis-ci]]  
+#### [[installation]]  
+#### [[quickstart]]  
+#### [[cloud testing]]  
+#### [[travis-ci]]  
 ----
-####[[zuul.yml]]  
-####[[zuulrc]]
+#### [[zuul.yml]]  
+#### [[zuulrc]]
