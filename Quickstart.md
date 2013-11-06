@@ -29,7 +29,7 @@ I recommend using the `tdd` or `qunit` testing style for simplicity in your test
 var assert = require('assert');
 
 // our test file needs to know where to find the module relative to itself
-var html = require(./my-module');
+var html = require('./my-module');
 
 // general category for the tests that follow
 suite('html');
