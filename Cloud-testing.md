@@ -2,7 +2,7 @@ Local testing is just the start and should be used to get your tests running and
 
 ### 1. get a saucelabs account
 
-Open source projects can use the awesome [free for open source](https://saucelabs.com/opensauce) version. User's with a saucelabs account already can skip this step.
+Open source projects can use the awesome [free for open source](https://saucelabs.com/opensauce) version. Users with a saucelabs account already can skip this step.
 
 ### 2. configure your account
 
