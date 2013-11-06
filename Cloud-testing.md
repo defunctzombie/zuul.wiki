@@ -26,7 +26,7 @@ browsers:
     version: 27..latest
 ```
 
-This will run our tests on the `chrome` web browser and test all versions from 27 to latest availabel on saucelabs.
+This will run our tests on the `chrome` web browser and test all versions from 27 to latest available on saucelabs.
 
 ### 4. run zuul
 
