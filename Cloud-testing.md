@@ -1,5 +1,3 @@
-# zuul in the cloud
-
 Local testing is just the start and should be used to get your tests running and make sure they pass on your browser and in your dev environment. Great client modules should also be tested across different browsers and operating systems. For this, we will leverage [saucelabs](https://saucelabs.com/home) to run our same tests in the browser.
 
 ### 1. get a saucelabs account
@@ -37,3 +35,7 @@ zuul -- test
 ```
 
 Notice that we do not specify --local since we will run in the cloud. Zuul will create a server, establish a tunnel, and then ask saucelabs to run your tests. You can open your [saucelabs dashboard](https://saucelabs.com/account) to see yur tests being run. Zuul will exit when all tests are done.
+
+## Done
+
+Once you are happy with your saucelabs tests (all passing I hope), you are ready to hook up the last piece: [[travis-ci]].
