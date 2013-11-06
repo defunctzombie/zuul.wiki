@@ -20,7 +20,7 @@ Obviously replace with your name and key
 Back in your project directory, add the following file `.zuul.yml`
 
 ```yaml
-ui: qunit
+ui: mocha-qunit
 browsers:
   - name: chrome
     version: 27..latest
