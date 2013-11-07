@@ -53,7 +53,7 @@ html: ./test/templates.html
 
 ### scripts (optional)
 
-A list of files or url to load into <script> tags on the page before tests run. This would be used to load jquery or other globals if your module and test code is not self contained.
+A list of files or url to load into `<script>` tags on the page before tests run. This would be used to load jquery or other globals if your module and test code is not self contained.
 
 ```yaml
 scripts:
