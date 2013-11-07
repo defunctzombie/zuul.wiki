@@ -43,6 +43,14 @@ browsers:
     version: 14..latest
 ```
 
+### html (optional)
+
+The `html` field allows you to inject custom html into the page. This is useful for testing app frameworks where you might want to specify some custom template logic. The html is inserted at the start of the body. See the [emberjs example](https://github.com/defunctzombie/zuul/tree/master/examples/ember_w_qunit).
+
+```
+html: ./test/templates.html
+```
+
 ### server (optional)
 
 This field can point to an optional shell command or javascript file to run as a testing support server. This is used to make testing with real ajax and websocket requests possible. Your command will be run with the `ZUUL_PORT` environment variable set to a port number you MUST use. If your server does not listen on this PORT then your test requests won't be able to reach it.
