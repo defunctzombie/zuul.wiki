@@ -1,40 +1,56 @@
-Local testing is just the start and should be used to get your tests running and make sure they pass on your browser and in your dev environment. Great client modules should also be tested across different browsers and operating systems. For this, we will leverage [saucelabs](https://saucelabs.com/home) to run our same tests in the browser.
+Once you have your tests running locally in your browser, it is time to run them across a range of other browsers and systems. This way you can be sure your code works in the browsers you wish to support.
+
+For our cloud testing we will we will leverage [saucelabs](https://saucelabs.com/home) to run our same tests in the browser.
 
 ### 1. get a saucelabs account
 
-Open source projects can use the awesome [free for open source](https://saucelabs.com/opensauce) version. Users with a saucelabs account already can skip this step.
+If you already have a saucelabs account you can skip this step.
 
-### 2. configure your account
+Open source projects can use the awesome [free for open source](https://saucelabs.com/opensauce) version of saucelabs. If you want to use saucelabs for company projects, please consider getting one of their paid accounts.
 
-Once you have a sauce account, they will assign you an `access key`. Open `~/.zuulrc` with your favorite editor and make it look like the following:
+### 2. educate zuul
+
+To run your tests in the cloud, zuul needs to know your saucelabs credentials (username and api key). Obviously you don't want to expose these in your repo so zuul has a better way: a [config file](zuulrc) in your home directory.
+
+Open `~/.zuulrc` with your favorite editor and make it look like the following:
 
 ```yaml
 sauce_username: my_awesome_username
 sauce_key: 550e8400-e29b-41d4-a716-446655440000
 ```
 
-Obviously replace with your name and key
+Obviously replace with your name and key from your account. See the [[zuulrc]] wiki page for more more details about this file.
 
 ### 3. select browsers to test
 
-Back in your project directory, add the following file `.zuul.yml`
+Back in your project directory (not your home directory where we put the zuulrc file), add the following file `.zuul.yml`
 
 ```yaml
 ui: mocha-qunit
 browsers:
   - name: chrome
     version: 27..latest
+  - name: ie
+    version: latest
+  - name: iphone
+    version: 6.1
 ```
 
-This will run our tests on the `chrome` web browser and test all versions from 27 to latest available on saucelabs.
+This will run our tests on `chrome`, `iphone`, and `internet explore` browsers. Take note of how versions can be specified. You can specify a specific number (safari example), use the special keyword `latest` to test the latest version (zuul will auto detect it), or specify a range using `..` to test all available versions including the range bounds.
+
+An available list of browsers can be found here https://saucelabs.com/docs/platforms
+
+See the [[zuul.yml]] page for other valid fields and examples.
 
 ### 4. run zuul
+
+We are now ready to run our tests in the cloud. Simply run zuul without the `--local` flag.
 
 ```shell
 zuul -- test
 ```
 
-Notice that we do not specify --local since we will run in the cloud. Zuul will create a server, establish a tunnel, and then ask saucelabs to run your tests. You can open your [saucelabs dashboard](https://saucelabs.com/account) to see yur tests being run. Zuul will exit when all tests are done.
+Zuul will create a server, establish a tunnel so saucelabs can find our tests, and then ask saucelabs to run your tests. You can open your [saucelabs dashboard](https://saucelabs.com/account) to see tests being run and their results. Zuul will exit when all tests are done.
 
 ## Done
 
