@@ -51,6 +51,20 @@ The `html` field allows you to inject custom html into the page. This is useful 
 html: ./test/templates.html
 ```
 
+### scripts (optional)
+
+A list of files or url to load into <script> tags on the page before tests run. This would be used to load jquery or other globals if your module and test code is not self contained.
+
+```yaml
+scripts:
+  - "http://cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.js"
+  - "http://cdnjs.cloudflare.com/ajax/libs/handlebars.js/1.0.0/handlebars.min.js"
+  - "http://builds.emberjs.com/tags/v1.2.0-beta.1/ember.js"
+  - "app.js"
+```
+
+See the ember w/qunit example for sample tests which use scripts.
+
 ### server (optional)
 
 This field can point to an optional shell command or javascript file to run as a testing support server. This is used to make testing with real ajax and websocket requests possible. Your command will be run with the `ZUUL_PORT` environment variable set to a port number you MUST use. If your server does not listen on this PORT then your test requests won't be able to reach it.
