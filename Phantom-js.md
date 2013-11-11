@@ -1,4 +1,4 @@
-## Running tests automatically with zuul and phantom-js
+This page explains how to rub tests automatically with zuul and phantom-js.
 
 ### Test script
 
