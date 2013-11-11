@@ -1,5 +1,6 @@
 This page explains how to rub tests automatically with zuul and phantom-js.
 
+**Note**: ath this point the steps explained below expect your tests to be runnable via [mocha][]
 ### Test script
 
 #### run-test
@@ -23,7 +24,7 @@ node_modules/.bin/mocha-phantomjs http://localhost:3100/__zuul
 clean
 ```
 
-Make this scipt executable via: `chmod u+x run-test`
+Place this script next to your `package.json` and make it executable via: `chmod u+x run-test`
 
 ### Kick it off when `npm test` is run
 
@@ -45,3 +46,4 @@ It also takes care of taking down the zuul server when the tests are finished, n
 
 - `test-dev` will stand up the zuul server and allow you to quickly re-run your tests during development.
 
+[mocha]:http://visionmedia.github.io/mocha/
