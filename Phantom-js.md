@@ -1,4 +1,4 @@
-This page explains how to rub tests automatically with zuul and phantom-js.
+This page explains how to run tests automatically with zuul and phantom-js.
 
 **Note**: at this point the steps explained below expect your tests to be runnable via [mocha][]
 ### Test script
