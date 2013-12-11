@@ -43,6 +43,20 @@ browsers:
     version: 14..latest
 ```
 
+Disjoint versions
+```yaml
+browsers:
+  - name: firefox
+    version: [19, 20]
+```
+
+Disjoint with ranges
+```yaml
+browsers:
+  - name: firefox
+    version: [19, 20, 23..latest]
+```
+
 ### html (optional)
 
 The `html` field allows you to inject custom html into the page. This is useful for testing app frameworks where you might want to specify some custom template logic. The html is inserted at the start of the body. See the [emberjs example](https://github.com/defunctzombie/zuul/tree/master/examples/ember_w_qunit).
