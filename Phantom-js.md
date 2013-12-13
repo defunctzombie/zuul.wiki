@@ -1,5 +1,12 @@
 This page explains how to run tests automatically with zuul and phantom-js.
 
+### Edit
+
+Although the below is still a valid approach, in the meantime [zuul-mp][] was published to make this a whole lot easier. So instead of the below you could just do the following to run your tests.
+
+    npm install -g zuul-mp
+    zuul-mp --local 3100
+
 **Note**: at this point the steps explained below expect your tests to be runnable via [mocha][]
 ### Test script
 
@@ -46,4 +53,5 @@ It also takes care of taking down the zuul server when the tests are finished, n
 
 - `test-dev` will stand up the zuul server and allow you to quickly re-run your tests during development.
 
+[zuul-mp]:https://github.com/thlorenz/zuul-mp
 [mocha]:http://visionmedia.github.io/mocha/
