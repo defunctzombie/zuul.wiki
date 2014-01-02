@@ -9,8 +9,10 @@ The `--phantom` flag works much like the `--local` flag we saw in the quickstart
 In order for the --phantom flag to function, you will need to install phantomjs as a devDependency for your project as shown in the sample `package.json` file below.
 
 ```json
+{
   "devDependencies": {
     "zuul": "<zuul version>"
     "phantomjs": "<phantomjs version>"
   }
+}
 ```
