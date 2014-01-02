@@ -11,7 +11,7 @@ In order for the --phantom flag to function, you will need to install phantomjs 
 ```json
 {
   "devDependencies": {
-    "zuul": "<zuul version>"
+    "zuul": "<zuul version>",
     "phantomjs": "<phantomjs version>"
   }
 }
