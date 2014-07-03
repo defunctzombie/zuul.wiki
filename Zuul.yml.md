@@ -88,3 +88,17 @@ server: ./test/support/server.js
 ```
 
 I recommend writing simple support servers using [expressjs](http://expressjs.com/). However, any shell command will be run so servers in ruby, python, etc are also supported.
+
+### firefox_profile (optional)
+
+Selenium (and Sauce Labs) support running Firefox instances with custom user profiles. This allows you to configure anything you can change in `about:config` programmatically for a test run. In `zuul`, you can set these options in `.zuul.yml` with a section under any Firefox browser entry. For instance:
+
+```yaml
+browsers:
+  - name: firefox
+    version: latest
+    firefox_profile:
+    - webgl.force-enabled: Yes
+```
+
+YAML values within the `firefox_profile` section will be transformed into a Firefox profile, zipped, and uploaded to the test worker. You can use YAML's `Yes` and `No` values for `true`/`false`.
