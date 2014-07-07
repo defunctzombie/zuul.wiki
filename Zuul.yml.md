@@ -98,7 +98,7 @@ browsers:
   - name: firefox
     version: latest
     firefox_profile:
-    - webgl.force-enabled: Yes
+      webgl.force-enabled: Yes
 ```
 
 YAML values within the `firefox_profile` section will be transformed into a Firefox profile, zipped, and uploaded to the test worker. You can use YAML's `Yes` and `No` values for `true`/`false`.
