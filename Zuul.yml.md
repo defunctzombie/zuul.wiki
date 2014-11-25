@@ -79,6 +79,43 @@ scripts:
 
 See the ember w/qunit example for sample tests which use scripts.
 
+### browserify (optional)
+
+You can set any of the configuration elements in the list below, and they'll be passed to `browserify`.
+
+- `plugin`
+- `external`
+- `ignore`
+- `exclude`
+- `transform`
+- `add`
+- `require`
+
+You can pass options to any of them, and you can use multiples as the configuration object is treated as an array!
+
+```yaml
+browserify:
+  - plugin: proxyquire-universal
+  - require: ./some-file.js
+    expose: intimidate
+    entry: true
+  - external: ./some-module.js
+  - transform: brfs
+  - transform: jadeify
+```
+
+You can also configure what's passed as the `opts` to `browserify(opts)` by adding an item with the `options` property.
+
+```yaml
+browserify:
+  - transform: coffeeify
+  - options:
+      extensions:
+        - .js
+        - .json
+        - .coffee
+```
+
 ### server (optional)
 
 This field can point to an optional shell command or javascript file to run as a testing support server. This is used to make testing with real ajax and websocket requests possible. Your command will be run with the `ZUUL_PORT` environment variable set to a port number you MUST use. If your server does not listen on this PORT then your test requests won't be able to reach it.
