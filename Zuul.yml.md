@@ -124,7 +124,14 @@ This field can point to an optional shell command or javascript file to run as a
 server: ./test/support/server.js
 ```
 
-I recommend writing simple support servers using [expressjs](http://expressjs.com/). However, any shell command will be run so servers in ruby, python, etc are also supported.
+I recommend writing simple support servers using [expressjs](http://expressjs.com/). However, any shell command will be run so servers in ruby, python, etc are also supported. $ZUUL_PORT can also be used as part of the arguments, enabling the use of command-line http servers:
+
+```yaml
+# Assuming python is installed
+server: "python -m SimpleHTTPServer $ZUUL_PORT"
+# If http-server is available, e.g. npm install -g http-server
+server: "http-server -p $ZUUL_PORT"
+```
 
 ### firefox_profile (optional)
 
