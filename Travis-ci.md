@@ -26,7 +26,7 @@ In order for the above travis configuration to work, we need to create a file wi
 
 ```json
 {
-    "name": "<put your project name here>"
+    "name": "<put your project name here>",
     "devDependencies": {
         "zuul": "1.0.1"
     },
