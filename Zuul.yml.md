@@ -116,6 +116,16 @@ browserify:
         - .coffee
 ```
 
+Transform options can also be provided like so:
+
+```
+browserify:
+  - transform:
+      name: reactify
+      es6: true # option passed to reactify
+  - transform: 6to5ify
+```
+
 ### server (optional)
 
 This field can point to an optional shell command or javascript file to run as a testing support server. This is used to make testing with real ajax and websocket requests possible. Your command will be run with the `ZUUL_PORT` environment variable set to a port number you MUST use. If your server does not listen on this PORT then your test requests won't be able to reach it.
