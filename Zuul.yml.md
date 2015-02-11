@@ -118,7 +118,7 @@ browserify:
 
 Transform options can also be provided like so:
 
-```
+```yaml
 browserify:
   - transform:
       name: reactify
