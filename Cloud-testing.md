@@ -38,7 +38,10 @@ browsers:
 
 This will run our tests on `chrome`, `iphone`, and `internet explore` browsers. Take note of how versions can be specified. You can specify a specific number (safari example), use the special keyword `latest` to test the latest version (zuul will auto detect it), or specify a range using `..` to test all available versions including the range bounds.
 
-An available list of browsers can be found here https://saucelabs.com/docs/platforms
+For chrome and firefox, you can also use `version: 39..dev` to even test stable, beta and dev channels.
+
+An available list of browsers can be found here https://saucelabs.com/docs/platforms and he JSON
+zuul reads is here: https://saucelabs.com/rest/v1/info/browsers/webdriver.
 
 See the [[zuul.yml]] page for other valid fields and examples.
 
