@@ -41,7 +41,7 @@ This will run our tests on `chrome`, `iphone`, and `internet explore` browsers. 
 For chrome and firefox, you can also use `version: 39..dev` to even test stable, beta and dev channels.
 
 An available list of browsers can be found here https://saucelabs.com/docs/platforms and the JSON
-zuul reads is here: https://saucelabs.com/rest/v1/info/browsers/webdriver.
+zuul reads is here: https://saucelabs.com/rest/v1/info/browsers/webdriver. You can also list the browsers directly on the command line with the `--list-available-browsers` flag.
 
 See the [[zuul.yml]] page for other valid fields and examples.
 
