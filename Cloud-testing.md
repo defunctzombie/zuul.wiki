@@ -45,6 +45,12 @@ zuul reads is here: https://saucelabs.com/rest/v1/info/browsers/webdriver. You c
 
 See the [[zuul.yml]] page for other valid fields and examples.
 
+See the available browsers by using:
+
+```shell
+zuul --list-available-browsers
+```
+
 ### 4. run zuul
 
 We are now ready to run our tests in the cloud. Simply run zuul without the `--local` flag.
