@@ -18,6 +18,12 @@ ui: mocha-tdd
 
 List of browsers to test in the cloud. Each entry starts with a `- name` field and must contain a `version` field and an optional `platform` field. If the platform field is omitted, a default platform will be selected.
 
+See the available browsers by using:
+
+```shell
+zuul --list-available-browsers
+```
+
 ```
 browsers:
   - name: chrome
@@ -56,6 +62,15 @@ browsers:
   - name: firefox
     version: [19, 20, 23..latest]
 ```
+
+Float version numbers
+```yaml
+browsers:
+  - name: iPhone
+    version: '8.0..latest'
+```
+
+Float version numbers should be quoted.
 
 ### html (optional)
 
