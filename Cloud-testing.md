@@ -36,7 +36,7 @@ browsers:
     version: 6.1
 ```
 
-This will run our tests on `chrome`, `iphone`, and `internet explore` browsers. Take note of how versions can be specified. You can specify a specific number (safari example), use the special keyword `latest` to test the latest version (zuul will auto detect it), or specify a range using `..` to test all available versions including the range bounds. When using float version numbers, you can add single quotes around them, like so: `version: '6.0'` or `version: '6.1..7.1'`.
+This will run our tests on `chrome`, `iphone`, and `internet explore` browsers. Take note of how versions can be specified. You can specify a specific number (safari example), use the special keyword `latest` to test the latest version (zuul will auto detect it), or specify a range using `..` to test all available versions including the range bounds. When using float version numbers that end in `.0` or that involve ranges, you should add single quotes around them, like so: `version: '6.0'` or `version: '6.1..7.1'`.
 
 For chrome and firefox, you can also use `version: 39..dev` to even test stable, beta and dev channels.
 
