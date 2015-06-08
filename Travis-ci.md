@@ -28,7 +28,7 @@ In order for the above travis configuration to work, we need to create a file wi
 {
     "name": "<put your project name here>",
     "devDependencies": {
-        "zuul": "1.0.1"
+        "zuul": "3.0.0"
     },
     "scripts": {
         "test": "zuul -- test.js"
