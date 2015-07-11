@@ -1,6 +1,6 @@
 Once you have your tests running locally in your browser, it is time to run them across a range of other browsers and systems. This way you can be sure your code works in the browsers you wish to support.
 
-For our cloud testing we will we will leverage [saucelabs](https://saucelabs.com/home) to run our same tests in the browser.
+For our cloud testing we will leverage [saucelabs](https://saucelabs.com/home) to run our same tests in the browser.
 
 ### 1. get a saucelabs account
 
