@@ -18,6 +18,8 @@ ui: mocha-tdd
 
 List of browsers to test in the cloud. Each entry starts with a `- name` field and must contain a `version` field and an optional `platform` field. If the platform field is omitted, a default platform will be selected.
 
+A browser version can be a specific version number, the keyword `latest`, the keyword `oldest`, or (for Firefox and Chrome) one of the keywords `beta`  or `dev`.
+
 ```yaml
 browsers:
   - name: chrome
@@ -43,6 +45,16 @@ browsers:
     version: 14..latest
 ```
 
+Range of versions with negative start index
+
+``` yaml
+browsers:
+  - name: firefox
+    version: -2..latest
+```
+
+This example would test the latest three stable versions of Firefox (latest - 2, latest - 1, latest).
+
 Disjoint versions
 ```yaml
 browsers:
@@ -55,6 +67,8 @@ Disjoint with ranges
 browsers:
   - name: firefox
     version: [19, 20, 23..latest]
+  - name: chrome
+    version: [-1..latest, beta]
 ```
 
 Float version numbers
