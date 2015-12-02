@@ -1,3 +1,5 @@
+# PhantomJS
+
 Zuul has builtin support for running your tests via [PhantomJS](http://phantomjs.org/) allowing for fast test iteration during development using `--phantom` CLI flag.
 
 ## Flags
