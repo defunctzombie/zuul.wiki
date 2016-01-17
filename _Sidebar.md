@@ -3,7 +3,7 @@
 * [[cloud testing]]
 * [[travis-ci]]
 * [[phantom-js]]
-* [[debugging-zuul]]
+* [Debugging Zuul](debugging-zuul)
 
 ----
 * [[zuul.yml]]
